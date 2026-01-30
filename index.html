@@ -1,0 +1,1983 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AdHabits — Professional Meta Ads Management for Affiliate Marketers." />
+  <meta name="keywords" content="meta ads, affiliate marketing, Facebook ads, lead generation" />
+  <meta name="author" content="AdHabits" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="AdHabits — Professional Meta Ads for Affiliates" />
+  <meta property="og:description" content="Let us run your Meta Ads & get you more leads. 3+ years experience, 290+ affiliates served." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://adhabits.in" />
+  <meta property="og:image" content="https://i.postimg.cc/3rVMTKYG/adhabits-logo.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <title>AdHabits — Professional Meta Ads for Affiliate Marketers</title>
+
+  <style>
+    :root {
+      --primary: #6366f1;
+      --primary-light: #818cf8;
+      --secondary: #8b5cf6;
+      --accent: #f59e0b;
+      --accent-light: #fbbf24;
+      --bg: #fafbfd;
+      --surface: rgba(255, 255, 255, 0.7);
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: rgba(148, 163, 184, 0.2);
+      --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      --radius: 16px;
+      --radius-sm: 12px;
+      --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 100px;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', system-ui, sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Floating Gradient Orbs Background */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.4;
+      z-index: -1;
+      animation: float 20s infinite ease-in-out;
+    }
+
+    .orb-1 {
+      width: 400px;
+      height: 400px;
+      background: linear-gradient(135deg, #818cf8, #c4b5fd);
+      top: -100px;
+      right: -100px;
+    }
+
+    .orb-2 {
+      width: 300px;
+      height: 300px;
+      background: linear-gradient(135deg, #f59e0b, #fbbf24);
+      top: 40%;
+      left: -150px;
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 350px;
+      height: 350px;
+      background: linear-gradient(135deg, #34d399, #6ee7b7);
+      bottom: -100px;
+      right: 20%;
+      animation-delay: -10s;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate(0, 0) scale(1); }
+      25% { transform: translate(50px, -50px) scale(1.1); }
+      50% { transform: translate(-30px, -100px) scale(0.9); }
+      75% { transform: translate(-50px, 50px) scale(1.05); }
+    }
+
+    /* Glassmorphism Navigation */
+    .nav {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 1000;
+      width: calc(100% - 40px);
+      max-width: 1200px;
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(20px) saturate(180%);
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      padding: 12px 24px;
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+    }
+
+    .nav.scrolled {
+      padding: 10px 24px;
+      box-shadow: 0 10px 40px -10px rgba(0,0,0,0.1);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--text);
+    }
+
+    .logo {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 14px;
+      padding: 8px 16px;
+      border-radius: 50px;
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+      background: rgba(99, 102, 241, 0.1);
+    }
+
+    .nav-links a.btn {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 10px 24px;
+      margin-left: 8px;
+    }
+
+    .nav-links a.btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.4);
+    }
+
+    .hamb {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 160px 0 100px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 16px;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      border-radius: 50px;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+      animation: fadeInUp 0.8s ease;
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(40px, 5vw, 64px);
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 24px;
+      background: linear-gradient(135deg, #1e293b 0%, #475569 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: fadeInUp 0.8s ease 0.1s both;
+    }
+
+    .hl2 {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      position: relative;
+      display: inline-block;
+    }
+
+    .hl2::after {
+      content: '';
+      position: absolute;
+      bottom: -5px;
+      left: 0;
+      width: 100%;
+      height: 8px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(139, 92, 246, 0.3));
+      border-radius: 4px;
+      z-index: -1;
+      transform: skewX(-15deg);
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      max-width: 90%;
+      animation: fadeInUp 0.8s ease 0.2s both;
+    }
+
+    .kpis {
+      display: flex;
+      gap: 24px;
+      margin-bottom: 32px;
+      animation: fadeInUp 0.8s ease 0.3s both;
+    }
+
+    .kpi-item {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .kpi-num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1;
+    }
+
+    .kpi-label {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .cta {
+      display: flex;
+      gap: 16px;
+      animation: fadeInUp 0.8s ease 0.4s both;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 16px 32px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 16px;
+      transition: var(--transition);
+      border: none;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+      transform: translateX(-100%);
+      transition: 0.6s;
+    }
+
+    .btn:hover::before {
+      transform: translateX(100%);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      box-shadow: 0 10px 30px -5px rgba(99, 102, 241, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 20px 40px -10px rgba(99, 102, 241, 0.5);
+    }
+
+    .btn-secondary {
+      background: white;
+      color: var(--text);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-secondary:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary);
+    }
+
+    .hero-visual {
+      position: relative;
+      animation: fadeInUp 0.8s ease 0.5s both;
+    }
+
+    .video-card {
+      background: white;
+      border-radius: 24px;
+      padding: 12px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+      position: relative;
+    }
+
+    .yt-embed {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16/9;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .yt-embed iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Trusted Brands Marquee */
+    .bnc {
+      padding: 40px 0;
+      overflow: hidden;
+      background: linear-gradient(to bottom, transparent, rgba(99, 102, 241, 0.03), transparent);
+    }
+
+    .bnc h3 {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .bnc-band {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bnc-band::before,
+    .bnc-band::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      width: 150px;
+      height: 100%;
+      z-index: 2;
+    }
+
+    .bnc-band::before {
+      left: 0;
+      background: linear-gradient(to right, var(--bg), transparent);
+    }
+
+    .bnc-band::after {
+      right: 0;
+      background: linear-gradient(to left, var(--bg), transparent);
+    }
+
+    .bnc-track {
+      display: flex;
+      gap: 32px;
+      animation: marquee 30s linear infinite;
+    }
+
+    @keyframes marquee {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .bnc-item {
+      flex-shrink: 0;
+      padding: 12px 24px;
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--text-muted);
+      box-shadow: var(--shadow);
+    }
+
+    /* Glass Cards */
+    .glass-card {
+      background: var(--surface);
+      backdrop-filter: blur(20px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .glass-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.8), transparent);
+    }
+
+    .glass-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(99, 102, 241, 0.3);
+    }
+
+    /* Sections */
+    .section {
+      padding: 100px 0;
+      position: relative;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 640px;
+      margin: 0 auto 60px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      padding: 6px 16px;
+      background: rgba(99, 102, 241, 0.1);
+      border: 1px solid rgba(99, 102, 241, 0.2);
+      border-radius: 50px;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(32px, 4vw, 48px);
+      font-weight: 800;
+      margin-bottom: 16px;
+      line-height: 1.2;
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: var(--text-muted);
+    }
+
+    /* Services Grid */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 24px;
+    }
+
+    .service-card {
+      composes: glass-card;
+    }
+
+    .service-icon {
+      width: 56px;
+      height: 56px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: var(--radius-sm);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 10px 20px -5px rgba(99, 102, 241, 0.3);
+    }
+
+    .service-card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .service-card ul {
+      margin-top: 16px;
+      list-style: none;
+    }
+
+    .service-card ul li {
+      padding-left: 20px;
+      position: relative;
+      color: var(--text-muted);
+      font-size: 14px;
+      margin: 8px 0;
+    }
+
+    .service-card ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* Expert Section */
+    .ex-wrap {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .ex-frame {
+      position: relative;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transform: perspective(1000px) rotateY(-5deg);
+      transition: var(--transition);
+    }
+
+    .ex-frame:hover {
+      transform: perspective(1000px) rotateY(0deg);
+    }
+
+    .ex-frame::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.2), transparent);
+      z-index: 1;
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .ex-frame:hover::before {
+      opacity: 1;
+    }
+
+    .ex-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .ex-frame:hover img {
+      transform: scale(1.05);
+    }
+
+    .ex-copy h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .ex-copy h2 span {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ex-copy > p {
+      font-size: 18px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      line-height: 1.7;
+    }
+
+    .ex-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+
+    .ex-stat {
+      padding: 24px;
+      background: white;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      text-align: center;
+      transition: var(--transition);
+    }
+
+    .ex-stat:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+      border-color: var(--primary);
+    }
+
+    .ex-stat .num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 36px;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ex-stat .lbl {
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 4px;
+    }
+
+    /* Plans */
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .plan-card {
+      background: white;
+      border-radius: 24px;
+      padding: 40px 32px;
+      border: 2px solid var(--border);
+      position: relative;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .plan-card.featured {
+      border-color: var(--primary);
+      transform: scale(1.05);
+      box-shadow: 0 20px 50px -20px rgba(99, 102, 241, 0.3);
+    }
+
+    .plan-card.featured::before {
+      content: 'Popular';
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      color: white;
+      padding: 6px 20px;
+      border-radius: 50px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .plan-card:hover {
+      transform: translateY(-10px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary-light);
+    }
+
+    .plan-card.featured:hover {
+      transform: scale(1.05) translateY(-10px);
+    }
+
+    .plan-header {
+      margin-bottom: 24px;
+    }
+
+    .plan-name {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 24px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .plan-price {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .strike {
+      text-decoration: line-through;
+      color: var(--text-muted);
+      font-size: 18px;
+    }
+
+    .price {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .plan-duration {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
+
+    .plan-features {
+      list-style: none;
+      margin-bottom: 32px;
+      flex-grow: 1;
+    }
+
+    .plan-features li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .plan-features li::before {
+      content: '✓';
+      width: 20px;
+      height: 20px;
+      background: rgba(52, 211, 153, 0.1);
+      color: #10b981;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .plan-btn {
+      width: 100%;
+      padding: 16px;
+      border-radius: 12px;
+      border: none;
+      background: var(--text);
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .plan-card.featured .plan-btn {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+    }
+
+    .plan-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -5px rgba(0,0,0,0.2);
+    }
+
+    /* Testimonials Carousel */
+    .tc-track {
+      display: flex;
+      gap: 24px;
+      overflow-x: auto;
+      padding: 20px 0;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+    }
+
+    .tc-track::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tc-card {
+      flex: 0 0 280px;
+      scroll-snap-align: start;
+      background: white;
+      border-radius: 20px;
+      padding: 8px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .tc-card:hover {
+      transform: translateY(-5px) scale(1.02);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .tc-shot {
+      border-radius: 16px;
+      overflow: hidden;
+      aspect-ratio: 9/16;
+      background: #f1f5f9;
+    }
+
+    .tc-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+
+    .tc-card:hover .tc-shot img {
+      transform: scale(1.05);
+    }
+
+    /* FAQ */
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    details {
+      background: white;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+      overflow: hidden;
+      transition: var(--transition);
+    }
+
+    details[open] {
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary-light);
+    }
+
+    summary {
+      padding: 24px 32px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      list-style: none;
+      transition: var(--transition);
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: '+';
+      width: 32px;
+      height: 32px;
+      background: rgba(99, 102, 241, 0.1);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: var(--primary);
+      font-size: 20px;
+      transition: var(--transition);
+    }
+
+    details[open] summary::after {
+      transform: rotate(45deg);
+      background: var(--primary);
+      color: white;
+    }
+
+    details p {
+      padding: 0 32px 24px;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* Contact Form */
+    .form-wrap {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .form-card {
+      background: white;
+      border-radius: 24px;
+      padding: 40px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .form-card h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .form-card > p {
+      color: var(--text-muted);
+      margin-bottom: 32px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 8px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    input, select {
+      width: 100%;
+      padding: 14px 18px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      font-size: 16px;
+      transition: var(--transition);
+      background: white;
+      font-family: inherit;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+    }
+
+    .form-btn {
+      width: 100%;
+      padding: 16px;
+      background: linear-gradient(135deg, #25d366, #128c7e);
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .form-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 20px -5px rgba(37, 211, 102, 0.4);
+    }
+
+    .right-box {
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      border-radius: 24px;
+      padding: 40px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .right-box h3 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .right-box > p {
+      opacity: 0.9;
+      margin-bottom: 32px;
+      line-height: 1.6;
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .stat {
+      text-align: center;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      backdrop-filter: blur(10px);
+    }
+
+    .stat .num {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .stat .lbl {
+      font-size: 12px;
+      opacity: 0.9;
+      line-height: 1.4;
+    }
+
+    /* Footer */
+    footer {
+      background: white;
+      border-top: 1px solid var(--border);
+      margin-top: 100px;
+      padding: 60px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+
+    .footer-brand {
+      max-width: 300px;
+    }
+
+    .footer-brand .logo {
+      margin-bottom: 16px;
+      width: 48px;
+      height: 48px;
+      font-size: 20px;
+    }
+
+    .footer-brand p {
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .footer-column h4 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      margin-bottom: 20px;
+      font-size: 16px;
+    }
+
+    .footer-column a {
+      display: block;
+      color: var(--text-muted);
+      margin: 12px 0;
+      font-size: 14px;
+      transition: var(--transition);
+    }
+
+    .footer-column a:hover {
+      color: var(--primary);
+      transform: translateX(4px);
+    }
+
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      background: rgba(99, 102, 241, 0.1);
+      border-radius: 50px;
+      color: var(--primary);
+      font-weight: 700;
+      margin-top: 16px;
+    }
+
+    .footer-bottom {
+      padding-top: 30px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    /* Back to Top */
+    #backToTop {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: white;
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: var(--primary);
+      box-shadow: var(--shadow-lg);
+      transition: var(--transition);
+      z-index: 999;
+    }
+
+    #backToTop:hover {
+      transform: translateY(-5px);
+      background: var(--primary);
+      color: white;
+    }
+
+    #backToTop.show {
+      display: flex;
+    }
+
+    /* Utilities */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border-width: 0;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 968px) {
+      .nav-links {
+        display: none;
+      }
+      
+      .hamb {
+        display: block;
+      }
+      
+      .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+      
+      .hero p {
+        max-width: 100%;
+      }
+      
+      .kpis {
+        justify-content: center;
+      }
+      
+      .cta {
+        justify-content: center;
+      }
+      
+      .hero-visual {
+        order: -1;
+      }
+      
+      .ex-wrap {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      
+      .form-wrap {
+        grid-template-columns: 1fr;
+      }
+      
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+      
+      .stat-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      
+      .plan-card.featured {
+        transform: scale(1);
+      }
+      
+      .plan-card.featured:hover {
+        transform: scale(1) translateY(-10px);
+      }
+    }
+
+    /* Animations */
+    @keyframes pulse-ring {
+      0% { transform: scale(0.8); opacity: 0.5; }
+      100% { transform: scale(1.3); opacity: 0; }
+    }
+
+    .pulse-btn::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: inherit;
+      background: inherit;
+      opacity: 0;
+      z-index: -1;
+      animation: pulse-ring 2s infinite;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Floating Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <a href="#features" class="sr-only">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#" class="brand" aria-label="AdHabits Home">
+        <div class="logo">A</div>
+        <span>AdHabits</span>
+      </a>
+      <nav class="nav-links" aria-label="Desktop menu">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#features">Features</a>
+        <a href="#expert">Expert</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#plans">Plans</a>
+        <a href="#faq">FAQ</a>
+        <a href="#getstart" class="btn btn-primary">Contact Us</a>
+      </nav>
+      <button class="hamb" id="hamb" aria-label="Toggle menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="eyebrow">
+              <span>⚡</span> Affiliate Marketers #1 Choice
+            </div>
+            <h1 id="hero-title">Let Us Run Your <span class="hl2">Meta Ads</span> & Get You More Leads</h1>
+            <p>Stop struggling with ad account bans and poor ROI. We handle everything from creative design to campaign optimization so you can focus on closing sales.</p>
+            
+            <div class="kpis">
+              <div class="kpi-item">
+                <span class="kpi-num reveal" data-count="3">0</span>
+                <span class="kpi-label">Years Experience</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-num reveal" data-count="290">0</span>
+                <span class="kpi-label">Affiliates Served</span>
+              </div>
+              <div class="kpi-item">
+                <span class="kpi-num reveal" data-count="60">0</span>
+                <span class="kpi-label">Top Performers</span>
+              </div>
+            </div>
+
+            <div class="cta">
+              <a href="#getstart" class="btn btn-primary pulse-btn">Yes, I want ad setup help!</a>
+              <a href="#features" class="btn btn-secondary">See How It Works</a>
+            </div>
+          </div>
+          
+          <div class="hero-visual">
+            <div class="video-card">
+              <div class="yt-embed">
+                <iframe
+                  src="https://www.youtube.com/embed/SG5MdFiP1zA?rel=0&modestbranding=1&playsinline=1"
+                  title="AdHabits Intro"
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted Brands -->
+    <section class="bnc" aria-labelledby="bnc-title">
+      <div class="container">
+        <h3 id="bnc-title">Trusted by top affiliates from these platforms</h3>
+        <div class="bnc-band">
+          <div class="bnc-track">
+            <span class="bnc-item">IDP</span>
+            <span class="bnc-item">MillionaireTrack</span>
+            <span class="bnc-item">Starteazy</span>
+            <span class="bnc-item">Bizgurukul</span>
+            <span class="bnc-item">LeadsGuru</span>
+            <span class="bnc-item">GyaanGrowth</span>
+            <span class="bnc-item">RichIND</span>
+            <span class="bnc-item">Forever</span>
+            <span class="bnc-item">Vastige</span>
+            <span class="bnc-item">IDP</span>
+            <span class="bnc-item">MillionaireTrack</span>
+            <span class="bnc-item">Bizgurukul</span>
+            <span class="bnc-item">LeadsGuru</span>
+            <span class="bnc-item">GyaanGrowth</span>
+            <span class="bnc-item">RichIND</span>
+            <span class="bnc-item">Forever</span>
+            <span class="bnc-item">Vastige</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Us</span>
+          <h2 id="about-title" class="section-title">About AdHabits</h2>
+          <p class="section-subtitle">Professional digital marketing agency specializing in Meta ads management for affiliate marketers</p>
+        </div>
+        
+        <div class="grid-3">
+          <div class="glass-card reveal">
+            <div class="service-icon">🎯</div>
+            <h3>Our Story</h3>
+            <p>Founded in 2021, AdHabits emerged from a simple observation: affiliate marketers needed specialized Meta ads management that understands their unique challenges.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="service-icon">🚀</div>
+            <h3>Our Mission</h3>
+            <p>To empower affiliate marketers with professional Meta ads management that drives quality leads while maintaining ethical advertising practices.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="service-icon">💡</div>
+            <h3>Our Approach</h3>
+            <p>We believe in transparent, data-driven marketing focusing on measurable results rather than empty promises.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Services</span>
+          <h2 id="services-title" class="section-title">Our Services</h2>
+          <p class="section-subtitle">Comprehensive digital marketing solutions tailored for affiliate marketers</p>
+        </div>
+        
+        <div class="grid-3">
+          <div class="service-card reveal">
+            <div class="service-icon">📱</div>
+            <h3>Meta Ads Management</h3>
+            <p>Complete Facebook and Instagram advertising management</p>
+            <ul>
+              <li>Campaign strategy and setup</li>
+              <li>Audience research and targeting</li>
+              <li>Ad creative development</li>
+              <li>Daily optimization and monitoring</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">📈</div>
+            <h3>Instagram Growth</h3>
+            <p>Organic and paid Instagram growth strategies</p>
+            <ul>
+              <li>Content strategy development</li>
+              <li>Instagram ads management</li>
+              <li>Story and reel promotion</li>
+              <li>Community engagement</li>
+            </ul>
+          </div>
+          <div class="service-card reveal">
+            <div class="service-icon">🎯</div>
+            <h3>Lead Generation</h3>
+            <p>Targeted lead generation campaigns</p>
+            <ul>
+              <li>Landing page optimization</li>
+              <li>Lead magnet creation</li>
+              <li>Conversion tracking setup</li>
+              <li>Lead nurturing strategies</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Why Us</span>
+          <h2 id="features-title" class="section-title">Why Choose AdHabits</h2>
+          <p class="section-subtitle">We deliver results that matter to your affiliate business</p>
+        </div>
+
+        <div class="grid-3">
+          <div class="glass-card reveal">
+            <div class="service-icon">👥</div>
+            <h3>290+ Affiliates Served</h3>
+            <p>Experience across multiple niches and platforms. We've seen what works and what doesn't.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="service-icon">🏆</div>
+            <h3>60+ Top Affiliates Monthly</h3>
+            <p>Consistent results for top performers. Our clients stay with us because we deliver.</p>
+          </div>
+          <div class="glass-card reveal">
+            <div class="service-icon">🔒</div>
+            <h3>Verified Results</h3>
+            <p>Transparent reporting & outcomes. No black box - you see exactly what we do.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Expert Section -->
+    <section id="expert" class="section" aria-labelledby="expert-title">
+      <div class="container">
+        <div class="ex-wrap">
+          <div class="ex-frame reveal">
+            <img src="https://i.postimg.cc/cC2f5c0G/IMG-5862-2.avif" alt="Rahman — Meta Ads Expert" loading="lazy" />
+          </div>
+
+          <div class="ex-copy">
+            <div class="reveal">
+              <span class="section-tag">Your Expert</span>
+              <h2 id="expert-title">Meet <span>Rahman</span></h2>
+              <p>With 3+ years in affiliate marketing & Meta ads, I've helped 250+ affiliates scale their business. I don't do theory — I run your campaigns end-to-end so you can focus on converting leads into sales.</p>
+            </div>
+
+            <div class="ex-stats reveal">
+              <div class="ex-stat">
+                <div class="num" data-count="3">0</div>
+                <div class="lbl">Years Experience</div>
+              </div>
+              <div class="ex-stat">
+                <div class="num" data-count="250">0</div>
+                <div class="lbl">Affiliates Served</div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary reveal" data-whatsapp="true" style="width: fit-content;">
+              💬 Let's talk with <strong>Rahman</strong> on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Testimonials</span>
+          <h2 id="testimonials-title" class="section-title">Hear from Them</h2>
+          <p class="section-subtitle">Real WhatsApp screenshots from happy clients</p>
+        </div>
+
+        <div class="tc-track reveal">
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/PJtN2tcP/nasreen-mam-finel.jpg" alt="Testimonial from Nasreen" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/G3qpbnVx/Rukkaya-appi-finel.jpg" alt="Testimonial from Rukkaya" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/LXSzFFwM/Farheen-mam.jpg" alt="Testimonial from Farheen" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/vBDGBcp7/Firdous-finel.jpg" alt="Testimonial from Firdous" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/CxF50LL7/Ahemadi-mam-finel.jpg" alt="Testimonial from Ahemadi" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/nhcF5R0w/balvinder-finel.jpg" alt="Testimonial from Balvinder" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/rFhXd8NQ/faizeen-finel.jpg" alt="Testimonial from Faizeen" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/FRbwhmKb/Nadeem-finel.jpg" alt="Testimonial from Nadeem" loading="lazy" /></div></div>
+          <div class="tc-card"><div class="tc-shot"><img src="https://i.postimg.cc/pL97pKTL/Rukhsaar-finel.jpg" alt="Testimonial from Rukhsaar" loading="lazy" /></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Plans Section -->
+    <section id="plans" class="section" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Pricing</span>
+          <h2 id="plans-title" class="section-title">Choose Your Plan</h2>
+          <p class="section-subtitle">Select the package that fits your goals & budget</p>
+        </div>
+
+        <div class="plan-grid reveal">
+          <article class="plan-card">
+            <div class="plan-header">
+              <div class="plan-name">Starter Plan</div>
+              <div class="plan-price">
+                <span class="strike">₹5,000</span>
+                <span class="price">₹3,999</span>
+                <span class="plan-duration">/ 1 Month</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li>Meta Ads Management (1 Month)</li>
+              <li>Ad Creative (By Our Team)</li>
+              <li>1 High-Converting Landing Page</li>
+              <li>Daily Ad Management</li>
+              <li>24/7 WhatsApp Support</li>
+            </ul>
+            <button class="plan-btn" data-plan="Starter Plan" data-price="3999" data-duration="1 Month">Get Started</button>
+          </article>
+
+          <article class="plan-card featured">
+            <div class="plan-header">
+              <div class="plan-name">Boost Plan</div>
+              <div class="plan-price">
+                <span class="strike">₹8,000</span>
+                <span class="price">₹6,999</span>
+                <span class="plan-duration">/ 2 Months</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li>All Starter Plan Benefits</li>
+              <li>WhatsApp & Call Support 2X</li>
+              <li>Optimization Cycle Improved</li>
+              <li>Detailed Targeting</li>
+            </ul>
+            <button class="plan-btn" data-plan="Boost Plan" data-price="6999" data-duration="2 Months">Get Started</button>
+          </article>
+
+          <article class="plan-card">
+            <div class="plan-header">
+              <div class="plan-name">Growth Plan</div>
+              <div class="plan-price">
+                <span class="strike">₹12,000</span>
+                <span class="price">₹9,999</span>
+                <span class="plan-duration">/ 3 Months</span>
+              </div>
+            </div>
+            <ul class="plan-features">
+              <li>All Starter + Boost Benefits</li>
+              <li>WhatsApp, Call & 1:1 Support</li>
+              <li>Deep Scaling Strategy</li>
+              <li>90-Days Growth Framework</li>
+            </ul>
+            <button class="plan-btn" data-plan="Growth Plan" data-price="9999" data-duration="3 Months">Get Started</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Contact</span>
+          <h2 id="contact-title" class="section-title">Contact Us</h2>
+          <p class="section-subtitle">Get in touch with our team for any queries or support</p>
+        </div>
+        
+        <div class="grid-3 reveal">
+          <div class="glass-card" style="text-align: center;">
+            <div class="service-icon" style="margin: 0 auto 16px;">📧</div>
+            <h3>Email Us</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">adhabits5@gmail.com</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <div class="service-icon" style="margin: 0 auto 16px;">📱</div>
+            <h3>WhatsApp / Phone</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">7258055245</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <div class="service-icon" style="margin: 0 auto 16px;">📍</div>
+            <h3>Location</h3>
+            <p style="color: var(--text-muted); margin-top: 8px;">Motihari, Bihar, India</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">FAQ</span>
+          <h2 id="faq-title" class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">Got questions? We've got answers.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details>
+            <summary>Which platforms do you work with?</summary>
+            <p>We work with IDP, Bizgurukul, MillionaireTrack, LeadsGuru, GyaanGrowth, RichIND, Forever, Vastige, and custom affiliate platforms.</p>
+          </details>
+          <details>
+            <summary>Minimum budget required?</summary>
+            <p>We recommend starting at ₹8–10k/month for testing & optimization. This gives us enough data to optimize your campaigns effectively.</p>
+          </details>
+          <details>
+            <summary>Do you provide copy & creative guidance?</summary>
+            <p>Yes — ad copy & creatives are provided/optimized by our team. We create high-converting visuals tailored to your niche.</p>
+          </details>
+          <details>
+            <summary>How quickly can I see results?</summary>
+            <p>Usually within 7–10 days of consistent spend and optimization. We continuously A/B test to improve performance.</p>
+          </details>
+          <details>
+            <summary>What kind of support do you provide?</summary>
+            <p>WhatsApp priority support, weekly optimization updates, detailed reporting, and strategy calls depending on your plan.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get Started Form -->
+    <section id="getstart" class="section" aria-labelledby="form-title">
+      <div class="container">
+        <div class="form-wrap">
+          <div class="form-card reveal">
+            <span class="section-tag">Get Started</span>
+            <h3 id="form-title">Get Started with AdHabits</h3>
+            <p>Hello Rahman sir, I am interested in your ad service. This is my detail 👇</p>
+
+            <form id="leadForm">
+              <div class="form-group">
+                <label for="platform">Platform *</label>
+                <select id="platform" required>
+                  <option value="">Select Platform</option>
+                  <option value="IDP">IDP</option>
+                  <option value="Bizgurukul">Bizgurukul</option>
+                  <option value="LeadsArk">LeadsArk</option>
+                  <option value="CareerFIXX">CareerFIXX</option>
+                  <option value="LeadsGuru">LeadsGuru</option>
+                  <option value="MillionaireTrack">MillionaireTrack</option>
+                  <option value="Gyankmao">Gyankmao</option>
+                  <option value="Starteazy">Starteazy</option>
+                  <option value="RichIND">RichIND</option>
+                  <option value="Forever">Forever</option>
+                  <option value="Vastige">Vastige</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="name">Your Name *</label>
+                <input id="name" type="text" placeholder="Enter your name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input id="phone" type="tel" placeholder="10-digit number" required pattern="[0-9]{10}">
+              </div>
+
+              <button type="submit" class="form-btn" id="sendBtn">
+                <span>Send on WhatsApp</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <p style="font-size: 13px; color: var(--text-muted); margin-top: 12px; text-align: center;">Auto-opens WhatsApp after saving</p>
+            </form>
+          </div>
+
+          <aside class="right-box reveal">
+            <h3>Ready to Get Daily Leads?</h3>
+            <p>Join 290+ affiliates who trust us with their Meta Ads. Click below to start your journey to consistent lead generation.</p>
+            <div class="stat-grid">
+              <div class="stat">
+                <div class="num" data-count="3">0</div>
+                <div class="lbl">Years</div>
+              </div>
+              <div class="stat">
+                <div class="num" data-count="250">0</div>
+                <div class="lbl">Affiliates</div>
+              </div>
+              <div class="stat">
+                <div class="num" data-count="50">0</div>
+                <div class="lbl">₹50L+ Budget</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="backToTop" aria-label="Back to top">↑</button>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">A</div>
+          <p>Professional Meta Ads management for affiliate marketers. Trusted by 290+ affiliates across India.</p>
+          <a href="https://www.instagram.com/adhabits.in/" target="_blank" class="social-link">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.4.5.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.5.4 1.2.5 2.4.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.5 2.4-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.5.2-1.2.4-2.4.5-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.4-.5-.6-.2-1-.5-1.4-.9-.4.4.8.7 1.4.9.5.2 1.2.4 2.4.5C8.4 2.2 8.8 2.2 12 2.2m0 1.8c-3.1 0-3.5 0-4.8.1-1 .1-1.5.2-1.9.4-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.2.4-.3.9-.4 1.9-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1 .2 1.5.4 1.9.2.5.4.8.7 1.1.3.3.6.5 1.1.7.4.2.9.3 1.9.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1-.1 1.5-.2 1.9-.4.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.2-.4.3-.9.4-1.9.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1-.2-1.5-.4-1.9-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.4-.2-.9-.3-1.9-.4-1.3.1-1.7-.1-4.8-.1z"/>
+            </svg>
+            Follow on Instagram
+          </a>
+        </div>
+        <div class="footer-column">
+          <h4>Services</h4>
+          <a href="#services">Meta Ads</a>
+          <a href="#services">Instagram Growth</a>
+          <a href="#services">Lead Generation</a>
+          <a href="#services">Consulting</a>
+        </div>
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#about">About</a>
+          <a href="#features">Features</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-column">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Refund Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AdHabits. All rights reserved. | Motihari, Bihar, India 845304</p>
+        <p style="margin-top: 8px; font-size: 13px;">Business Phone: 7258055245 | Email: adhabits5@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Meta Pixel Code (Preserved) -->
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+    (window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    
+    fbq('init', '1615358806544488');
+    fbq('init', '1255041905596153');
+    fbq('track', 'PageView');
+  </script>
+
+  <script>
+    // Scroll Reveal Animation
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: "0px 0px -50px 0px"
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+          
+          // Animate numbers
+          if (entry.target.querySelector('.kpi-num, .num')) {
+            const nums = entry.target.querySelectorAll('[data-count]');
+            nums.forEach(num => {
+              const target = parseInt(num.getAttribute('data-count'));
+              let current = 0;
+              const increment = target / 50;
+              const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                  num.textContent = target;
+                  clearInterval(timer);
+                } else {
+                  num.textContent = Math.floor(current);
+                }
+              }, 30);
+            });
+          }
+          
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal, .glass-card, .plan-card, details').forEach((el) => {
+      observer.observe(el);
+    });
+
+    // Back to Top
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 500) {
+        backToTop.classList.add('show');
+      } else {
+        backToTop.classList.remove('show');
+      }
+    });
+
+    backToTop.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    // Form Handling
+    const leadForm = document.getElementById('leadForm');
+    const sendBtn = document.getElementById('sendBtn');
+    let selectedPlan = '';
+
+    // Plan selection
+    document.querySelectorAll('.plan-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        selectedPlan = this.getAttribute('data-plan');
+        document.getElementById('getstart').scrollIntoView({ behavior: 'smooth' });
+        
+        // Track
+        if (typeof fbq !== 'undefined') {
+          fbq('track', 'AddToCart', {
+            content_name: selectedPlan,
+            value: parseInt(this.getAttribute('data-price')),
+            currency: 'INR'
+          });
+        }
+      });
+    });
+
+    leadForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const platform = document.getElementById('platform').value;
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      
+      if (!platform || !name || !phone) {
+        alert('Please fill all fields');
+        return;
+      }
+
+      sendBtn.disabled = true;
+      sendBtn.innerHTML = '<span>Sending...</span>';
+
+      // Submit to Google Sheets
+      const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbznR1Wk3Gn2jztC1ZXnBW4jr52146ctHC3phfdn8Ve3zuwKvCflNIOy_sxfPZNhQbbf/exec";
+      const formData = new FormData();
+      formData.append('name', name);
+      formData.append('phone', phone);
+      formData.append('platform', platform);
+      formData.append('plan', selectedPlan || 'Starter');
+      formData.append('timestamp', new Date().toISOString());
+      
+      try {
+        await fetch(SCRIPT_URL, {
+          method: 'POST',
+          body: formData,
+          mode: 'no-cors'
+        });
+      } catch(e) {}
+
+      // Track Lead
+      if (typeof fbq !== 'undefined') {
+        fbq('track', 'Lead', {
+          content_name: selectedPlan || 'Starter',
+          content_category: platform,
+          value: selectedPlan.includes('6,999') ? 6999 : selectedPlan.includes('9,999') ? 9999 : 3999,
+          currency: 'INR'
+        });
+      }
+
+      // Open WhatsApp
+      const WHATSAPP_TO = "919610580359";
+      const msg = `Hello Rahman sir,\n\nI am interested in your ad service. My details:\n\n📋 Platform: ${platform}\n👤 Name: ${name}\n📱 Phone: ${phone}\n💼 Plan: ${selectedPlan || 'Starter'}\n\nPlease share details and next steps.`;
+      
+      window.open(`https://wa.me/${WHATSAPP_TO}?text=${encodeURIComponent(msg)}`, '_blank');
+      
+      setTimeout(() => {
+        sendBtn.disabled = false;
+        sendBtn.innerHTML = '<span>Send on WhatsApp</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+        leadForm.reset();
+        selectedPlan = '';
+      }, 1500);
+    });
+
+    // WhatsApp buttons tracking
+    document.querySelectorAll('[data-whatsapp="true"]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (typeof fbq !== 'undefined') {
+          fbq('trackCustom', 'WhatsAppClick');
+        }
+      });
+    });
+
+    // Mobile menu toggle (basic)
+    const hamb = document.getElementById('hamb');
+    const nav = document.querySelector('.nav-links');
+    
+    hamb.addEventListener('click', () => {
+      nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+      nav.style.position = 'absolute';
+      nav.style.top = '100%';
+      nav.style.left = '0';
+      nav.style.right = '0';
+      nav.style.background = 'white';
+      nav.style.flexDirection = 'column';
+      nav.style.padding = '20px';
+      nav.style.borderRadius = '20px';
+      nav.style.boxShadow = '0 20px 40px rgba(0,0,0,0.1)';
+      nav.style.marginTop = '10px';
+    });
+
+    // Nav scroll effect
+    window.addEventListener('scroll', () => {
+      const nav = document.querySelector('.nav');
+      if (window.scrollY > 100) {
+        nav.classList.add('scrolled');
+      } else {
+        nav.classList.remove('scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
